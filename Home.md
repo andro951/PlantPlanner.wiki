@@ -4,6 +4,8 @@ Welcome to the PlantPlanner wiki!
 
 [Architecture](https://github.com/andro951/PlantPlanner/wiki/architecture)
 
+[API Documentation](https://github.com/andro951/PlantPlanner/wiki/apidocumentation)
+
 [Database Schema](https://github.com/andro951/PlantPlanner/wiki/databaseschema)
 
 [Requirements](https://github.com/andro951/PlantPlanner/wiki/requirements)
