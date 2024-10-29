@@ -4,14 +4,14 @@ Welcome to the PlantPlanner wiki!
 
 [Architecture](https://github.com/andro951/PlantPlanner/wiki/architecture)
 
-[API Documentation](https://github.com/andro951/PlantPlanner/wiki/apidocumentation)
+[API Documentation](https://github.com/andro951/PlantPlanner/wiki/api documentation)
 
-[Backend Services](https://github.com/andro951/PlantPlanner/wiki/backendservices)
+[Backend Services](https://github.com/andro951/PlantPlanner/wiki/backend services)
 
-[Database Schema](https://github.com/andro951/PlantPlanner/wiki/databaseschema)
+[Database Schema](https://github.com/andro951/PlantPlanner/wiki/database schema)
 
 [Requirements](https://github.com/andro951/PlantPlanner/wiki/requirements)
 
-[User Guides](https://github.com/andro951/PlantPlanner/wiki/userguides)
+[User Guides](https://github.com/andro951/PlantPlanner/wiki/user guides)
 
-[UX Flow](https://github.com/andro951/PlantPlanner/wiki/uxflow)
+[UX Flow](https://github.com/andro951/PlantPlanner/wiki/ux flow)
