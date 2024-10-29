@@ -14,4 +14,4 @@ Welcome to the PlantPlanner wiki!
 
 [User Guides](https://github.com/andro951/PlantPlanner/wiki/user%20guides)
 
-[UX Flow](https://github.com/andro951/PlantPlanner/wiki/uxflow)
+[UX Flow](https://github.com/andro951/PlantPlanner/wiki/ux%20flow)
