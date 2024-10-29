@@ -12,6 +12,6 @@ Welcome to the PlantPlanner wiki!
 
 [Requirements](https://github.com/andro951/PlantPlanner/wiki/requirements)
 
-[User Guides](https://github.com/andro951/PlantPlanner/wiki/userguides)
+[User Guides](https://github.com/andro951/PlantPlanner/wiki/user%20guides)
 
 [UX Flow](https://github.com/andro951/PlantPlanner/wiki/uxflow)
