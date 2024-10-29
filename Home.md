@@ -6,7 +6,7 @@ Welcome to the PlantPlanner wiki!
 
 [API Documentation](https://github.com/andro951/PlantPlanner/wiki/api%20documentation)
 
-[Backend Services](https://github.com/andro951/PlantPlanner/wiki/backendservices)
+[Backend Services](https://github.com/andro951/PlantPlanner/wiki/backend%20services)
 
 [Database Schema](https://github.com/andro951/PlantPlanner/wiki/databaseschema)
 
