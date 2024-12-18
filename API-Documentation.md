@@ -136,8 +136,6 @@ Authorization: Bearer <FirebaseToken>
 
 
 ### PlantNet 
-
 The PlantNet API is a GET method-based API that allows for the identification of plant species. It supports detection through various input methods, including live camera feeds, uploaded images, image URLs, or locally stored files. PlantNet provides a plant identification system to classify plant species.
-
 The API is free to use, offering 500 requests per day under the free tier, making it an accessible solution for projects like our Plant Planner app. This API enables plant identification, enhancing user interaction and providing valuable insights into plant species.
  
