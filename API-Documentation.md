@@ -7,6 +7,7 @@ This section documents the Web APIs and custom cloud functions used by the Plant
 
 #### PermapeoplePlantById (GET)
 https://permapeople.org/api/plants/[id]
+
 Variables:
 id (integer) - This is the PermapeopleId stored in the plants.bd SQLite database and Users->MyPlants Firestore Database.
 
