@@ -17,6 +17,7 @@ This section documents the Web APIs and custom cloud functions used by the Plant
 | `/api/reminders/{reminderId}` | `GET` | Retrieves a specific reminder for a plant        |
 | `/api/reminders/{reminderId}` | `DELETE` | Deletes a specific reminder                   |
 | `/api/GetPlantURL/{ImageURL}` | `GET` | Identify a plant through url or Imagepath        |
+| `/api/PlantDiseaseIdentification/{plant}`| `GET`| Provide information about common plant diseases|
 
 ### Request and Response Formats
 #### `/api/users` (POST)
@@ -135,6 +136,42 @@ Authorization: Bearer <FirebaseToken>
     }
     ```
 ### PlantNet 
-The PlantNet API is a GET method-based API that allows for the identification of plant species. It supports detection through various input methods, including live camera feeds, uploaded images, image URLs, or locally stored files. PlantNet provides a plant identification system to classify plant species.
+The PlantNet API (/api/GetPlantURL) is a GET method-based API that allows for the identification of plant species. It supports detection through various input methods, including live camera feeds, uploaded images, image URLs, or locally stored files. PlantNet provides a plant identification system to classify plant species.
 The API is free to use, offering 500 requests per day under the free tier, making it an accessible solution for projects like our Plant Planner app. This API enables plant identification, enhancing user interaction and providing valuable insights into plant species.
+
+
+#### `/api/PlantDiseaseIdentification/{plant}` (GET)
+- **Request:**
+  - **Headers:** ``
+  - **Query Parameters:**
+    ```
+     | Parameter Name    | Required | Type   | Description                            |
+     |-------------------|----------|--------|----------------------------------------|
+     | `Key`             | Yes      | String | Private Key API  |
+     | `Page`            | Yes      | Integer|Refers to number of page results|
+     | `ID`              | No       | Integer|  ID of a plant |
+     | `q`               | No       | String | queries plant diseases by plant name |
+
+    ```
+- **Response:**
+  - **Status:** 200 (Success)
+  - **Body:**
+    ```json
+    {
+      "ScientificName": "string",
+      "CommonNames": "string",
+      "DescribeDisease": "string",
+      "QuestionDisease": "string",
+      "DetailDisease": "string",
+      "DiseaseHost": "array[string]",
+      "ThumbnailImage": "array[images]"
+      "Diseasesecure": "array[string]"
+      "LongSolution": "array[string]"
+      "EasySolutio": "array[string]"
+
+    }
+    ```
+### Perenual API
+The Perenual API (/api/PlantDiseaseIdentification/{plant}) is a GET method-based API designed for identifying and diagnosing common plant diseases. By providing a plant species string, the API retrieves detailed information about potential diseases, remedies, and additional insights to support plant care and health. This API offers 100 free requests per day, making it a practical choice for projects like our Plant Planner app. It helps users detect and address plant health issues effectively, ensuring informed solutions.
+
 
