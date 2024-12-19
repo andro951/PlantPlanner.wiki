@@ -5,7 +5,32 @@
 **Purpose:**  
 This section documents the Web APIs and custom cloud functions used by the PlantPlanner app. It includes information on the available endpoints, request methods, data formats, and authentication mechanisms.
 
+#### 
 
+```json
+{
+  "id": "integer",
+  "name": "string",
+  "slug": "string",
+  "data": list(
+    "key": "string",
+    "value": "string"
+  ),
+  "description": "string",
+  "created_at": "datetime",
+  "updated_at": "datetime",
+  "scientific_name": "string",
+  "parent_id": "integer",
+  "adopter_id": "integer",
+  "version": "integer",
+  "type": "string",
+  "link": "string",
+  "images": {
+    "thumb": "url",
+    "title": "url"
+  }
+}
+```
 
 #### `/api/plants` (POST)
 - **Request:**
