@@ -120,7 +120,6 @@ This section documents the Web APIs and custom cloud functions used by the Plant
     ```
 
 
-```
 #### `/api/GetPlantURL` (GET)
 - **Request:**
   - **Headers:** `Content-Type: application/json`
