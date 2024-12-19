@@ -5,7 +5,10 @@
 **Purpose:**  
 This section documents the Web APIs and custom cloud functions used by the PlantPlanner app. It includes information on the available endpoints, request methods, data formats, and authentication mechanisms.
 
-#### 
+#### PermapeoplePlantById (GET)
+https://permapeople.org/api/plants/[id]
+Variables:
+id (integer) - This is the PermapeopleId stored in the plants.bd SQLite database and Users->MyPlants Firestore Database.
 
 ```json
 {
