@@ -32,34 +32,27 @@ This section provides a detailed structure of the Firestore database used in the
 | `settings`      | `map`      | User-specific app settings              |
   
 #### plants.db (SQLite Database)
-<html>
-<body>
-<!--StartFragment-->
-Column Name | Data Type | Description
--- | -- | --
-Id | INTEGER | Primary key for the plant entry.
-PermapeopleId | INTEGER | External identifier for integration with PermaPeople database.
-Name | TEXT | Common name of the plant.
-ScientificName | TEXT | Scientific name of the plant.
-Type | TEXT | Type or category of the plant (e.g., shrub, tree, flower).
-Family | TEXT | Family to which the plant belongs.
-WateringFrequencyInDays | REAL | Average number of days between watering.
-MinTemperatureCelsius | REAL | Minimum temperature (in Celsius) the plant can tolerate.
-MaxTemperatureCelsius | REAL | Maximum temperature (in Celsius) the plant can tolerate.
-LightType | TEXT | Type of light the plant prefers (e.g., full sun, partial shade).
-HoursOfLightPerDay | REAL | Minimum hours of light required per day.
-MinHumidity | REAL | Minimum humidity level (percentage) required for the plant.
-MaxHumidity | REAL | Maximum humidity level (percentage) tolerable for the plant.
-MinPH | REAL | Minimum soil pH required.
-MaxPH | REAL | Maximum soil pH tolerable.
-ExpectedHeightMeters | REAL | Expected height of the plant (in meters).
-ExpectedWidthMeters | REAL | Expected width of the plant (in meters).
-FertilizerFrequencyInDays | REAL | Average number of days between fertilizer applications.
-FertilizerType | TEXT | Type of fertilizer recommended.
-SoilType | TEXT | Preferred type of soil.
-ThumbImage | TEXT | Path or URL to the thumbnail image for the plant.
-TitleImage | TEXT | Path or URL to the title image for the plant.
-
-<!--EndFragment-->
-</body>
-</html>
+| Column Name               | Data Type  | Description                                                          |
+|---------------------------|------------|----------------------------------------------------------------------|
+| Id                        | INTEGER    | Primary key for the plant entry.                                     |
+| PermapeopleId             | INTEGER    | External identifier for integration with PermaPeople database.       |
+| Name                      | TEXT       | Common name of the plant.                                            |
+| ScientificName            | TEXT       | Scientific name of the plant.                                        |
+| Type                      | TEXT       | Type or category of the plant (e.g., shrub, tree, flower).           |
+| Family                    | TEXT       | Family to which the plant belongs.                                   |
+| WateringFrequencyInDays   | REAL       | Average number of days between watering.                             |
+| MinTemperatureCelsius     | REAL       | Minimum temperature (in Celsius) the plant can tolerate.             |
+| MaxTemperatureCelsius     | REAL       | Maximum temperature (in Celsius) the plant can tolerate.             |
+| LightType                 | TEXT       | Type of light the plant prefers (e.g., full sun, partial shade).     |
+| HoursOfLightPerDay        | REAL       | Minimum hours of light required per day.                             |
+| MinHumidity               | REAL       | Minimum humidity level (percentage) required for the plant.          |
+| MaxHumidity               | REAL       | Maximum humidity level (percentage) tolerable for the plant.         |
+| MinPH                     | REAL       | Minimum soil pH required.                                            |
+| MaxPH                     | REAL       | Maximum soil pH tolerable.                                           |
+| ExpectedHeightMeters      | REAL       | Expected height of the plant (in meters).                            |
+| ExpectedWidthMeters       | REAL       | Expected width of the plant (in meters).                             |
+| FertilizerFrequencyInDays | REAL       | Average number of days between fertilizer applications.              |
+| FertilizerType            | TEXT       | Type of fertilizer recommended.                                      |
+| SoilType                  | TEXT       | Preferred type of soil.                                              |
+| ThumbImage                | TEXT       | Path or URL to the thumbnail image for the plant.                    |
+| TitleImage                | TEXT       | Path or URL to the title image for the plant.                        |
