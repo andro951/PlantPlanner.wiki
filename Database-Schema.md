@@ -3,33 +3,21 @@
 ## Database Schema
 
 **Purpose:**  
-This section provides a detailed structure of the Firestore database used in the PlantPlanner app, including a visual database diagram, an explanation of the collections and documents, and field details with data types. The schema follows the 305Soft standard JSON schema.
+This section provides a detailed structure of the Firestore and SQLite databases used in the PlantPlanner app, including an explanation of the collections and documents, and field details with data types.
 
-### Database Diagram
-![Database Diagram](path/to/database-diagram.png)  
-*A visual representation of the Firestore collections and documents structure for PlantPlanner.*
-
-### Collections and Documents
-1. **Users**  
-   - **Description:** Stores information for each user.
-   - **Document Structure:** Each document is named by the user’s unique ID and contains personal details and settings.
-   
-2. **Plants**  
-   - **Description:** Contains information on each plant added by users.
-   - **Document Structure:** Each document is named with a unique plant ID and includes details about the plant type, care schedule, and reminders.
-
-3. **Reminders**  
-   - **Description:** Manages individual watering reminders for each plant.
-   - **Document Structure:** Each document is named by a unique reminder ID and stores details on the timing and frequency of watering notifications.
-
-### Fields and Data Types
 #### Users Collection
-| Field           | Data Type  | Description                             |
-|-----------------|------------|-----------------------------------------|
-| `userId`        | `string`   | Unique identifier for each user         |
-| `username`      | `string`   | User’s display name                     |
-| `email`         | `string`   | User’s email address                    |
-| `settings`      | `map`      | User-specific app settings              |
+
+Stores information for each user.  Each document is named by the user’s unique ID and contains personal details and settings.
+
+| Field           | Data Type  | Description                                  |
+|-----------------|------------|----------------------------------------------|
+| `uid`           | `string`   | Unique identifier for each user              |
+| `display_name`  | `string`   | User’s display name                          |
+| `email`         | `string`   | User’s email address                         |
+| `created_time`  | `string`   | Time the document was created                |
+| `photo_url`     | `string`   | User's profile photo url in Firebase Storage |
+| `phone_number`  | `string`   | User's phone number                          |
+
   
 #### plants.db (SQLite Database)
 
@@ -59,6 +47,7 @@ This database was created by pulling all of the plants from Permapeople then hav
 | SoilType                  | TEXT       | Preferred type of soil.                                              |
 | ThumbImage                | TEXT       | URL for the Permapeople thumbnail image for the plant.               |
 | TitleImage                | TEXT       | URL for the Permapeople title image for the plant.                   |
+
 
 FlutterFlow Queries:
 PlantQuery - Takes 2 arguments;
