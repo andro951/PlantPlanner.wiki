@@ -24,7 +24,6 @@ Outline the key functional and non-functional requirements necessary for the Pla
 
 5. **Data Sync and Storage**
    - All plant and reminder data is stored in Firestore, allowing cross-device data access.
-   - Offline access allows users to view and update their plant information even without internet connectivity.
 
 6. **Analytics and Metrics**
    - Track key interactions (e.g., plant addition, reminder dismissals) to monitor app usage.
