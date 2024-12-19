@@ -120,12 +120,6 @@ This section documents the Web APIs and custom cloud functions used by the Plant
     ```
 
 
-### Authentication
-Authentication for the PlantPlanner API is managed via Firebase Authentication. Each request from an authenticated user must include a Firebase-generated token in the request headers. Tokens are issued upon user login and must be passed in the `Authorization` header for secure access.
-
-**Example Header:**
-```http
-Authorization: Bearer <FirebaseToken>
 ```
 #### `/api/GetPlantURL` (GET)
 - **Request:**
