@@ -42,20 +42,20 @@ This database was created by pulling all of the plants from Permapeople then hav
 | Name                      | TEXT       | Common name of the plant.                                            |
 | ScientificName            | TEXT       | Scientific name of the plant.                                        |
 | Type                      | TEXT       | Type or category of the plant (e.g., shrub, tree, flower).           |
-| Family                    | TEXT       | Family to which the plant belongs.                                   |
-| WateringFrequencyInDays   | REAL       | Average number of days between watering.                             |
+| Family                    | TEXT       | Family of the plant.                                                 |
+| WateringFrequencyInDays   | REAL       | Suggested number of days between watering.                           |
 | MinTemperatureCelsius     | REAL       | Minimum temperature (in Celsius) the plant can tolerate.             |
 | MaxTemperatureCelsius     | REAL       | Maximum temperature (in Celsius) the plant can tolerate.             |
 | LightType                 | TEXT       | Type of light the plant prefers (e.g., full sun, partial shade).     |
-| HoursOfLightPerDay        | REAL       | Minimum hours of light required per day.                             |
-| MinHumidity               | REAL       | Minimum humidity level (percentage) required for the plant.          |
-| MaxHumidity               | REAL       | Maximum humidity level (percentage) tolerable for the plant.         |
+| HoursOfLightPerDay        | REAL       | Optimal hours of light required per day.                             |
+| MinHumidity               | REAL       | Minimum humidity level required for the plant.  10.0 means 10%       |
+| MaxHumidity               | REAL       | Maximum humidity level tolerable for the plant. 10.0 means 10%       |
 | MinPH                     | REAL       | Minimum soil pH required.                                            |
 | MaxPH                     | REAL       | Maximum soil pH tolerable.                                           |
 | ExpectedHeightMeters      | REAL       | Expected height of the plant (in meters).                            |
 | ExpectedWidthMeters       | REAL       | Expected width of the plant (in meters).                             |
-| FertilizerFrequencyInDays | REAL       | Average number of days between fertilizer applications.              |
+| FertilizerFrequencyInDays | REAL       | Suggested number of days between fertilizer applications.            |
 | FertilizerType            | TEXT       | Type of fertilizer recommended.                                      |
 | SoilType                  | TEXT       | Preferred type of soil.                                              |
-| ThumbImage                | TEXT       | Path or URL to the thumbnail image for the plant.                    |
-| TitleImage                | TEXT       | Path or URL to the title image for the plant.                        |
+| ThumbImage                | TEXT       | URL for the Permapeople thumbnail image for the plant.               |
+| TitleImage                | TEXT       | URL for the Permapeople title image for the plant.                   |
