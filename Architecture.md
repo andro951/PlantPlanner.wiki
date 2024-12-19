@@ -3,11 +3,7 @@
 ## Architecture
 
 **Purpose:**  
-This section details the structure and components of the PlantPlanner app, covering both frontend and backend aspects. Here, you'll find a visual representation of the system architecture, along with descriptions of the main components and their interactions.
-
-### Architecture Diagram
-![Architecture Diagram](path/to/architecture-diagram.png)  
-*A visual representation of PlantPlanner’s system architecture, showing the interaction between frontend, backend, and external services.*
+This section details the structure and components of the PlantPlanner app, covering both frontend and backend aspects. Here, you'll find descriptions of the main components and their interactions.
 
 ### Frontend Architecture
 The frontend of PlantPlanner is built with Flutter, providing a cross-platform experience for both iOS and Android. Key components include:
