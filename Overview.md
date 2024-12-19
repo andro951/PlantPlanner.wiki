@@ -21,5 +21,6 @@ PlantPlanner allows users to add and organize plants within their personal colle
 - **Dart/Flutter:** For building a cross-platform mobile application.
 - **FlutterFlow:** For visual design and UI prototyping.
 - **Firestore/Firebase:** For real-time data storage and user authentication.
+- **SQLite Database:** For accessing plant data on local devices.
 
 ---
