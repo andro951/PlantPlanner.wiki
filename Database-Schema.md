@@ -32,10 +32,13 @@ This section provides a detailed structure of the Firestore database used in the
 | `settings`      | `map`      | User-specific app settings              |
   
 #### plants.db (SQLite Database)
+
+This database was created by pulling all of the plants from Permapeople then having ChatGPT 3.5 turbo populate the information, meaning this data is only as reliable as asking ChatGPT.
+
 | Column Name               | Data Type  | Description                                                          |
 |---------------------------|------------|----------------------------------------------------------------------|
 | Id                        | INTEGER    | Primary key for the plant entry.                                     |
-| PermapeopleId             | INTEGER    | External identifier for integration with PermaPeople database.       |
+| PermapeopleId             | INTEGER    | Used to obtain the permapeople data for this plant.                  |
 | Name                      | TEXT       | Common name of the plant.                                            |
 | ScientificName            | TEXT       | Scientific name of the plant.                                        |
 | Type                      | TEXT       | Type or category of the plant (e.g., shrub, tree, flower).           |
