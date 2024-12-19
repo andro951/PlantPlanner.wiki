@@ -12,10 +12,10 @@ This section documents the Web APIs and custom cloud functions used by the Plant
   "id": "integer",
   "name": "string",
   "slug": "string",
-  "data": list(
+  "data": list[
     "key": "string",
     "value": "string"
-  ),
+  ],
   "description": "string",
   "created_at": "datetime",
   "updated_at": "datetime",
