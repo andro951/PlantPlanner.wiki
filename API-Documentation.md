@@ -5,46 +5,7 @@
 **Purpose:**  
 This section documents the Web APIs and custom cloud functions used by the PlantPlanner app. It includes information on the available endpoints, request methods, data formats, and authentication mechanisms.
 
-### API Endpoints
-| Endpoint                  | Method | Description                                         |
-|---------------------------|--------|-----------------------------------------------------|
-| `/api/users`              | `POST` | Registers a new user                                |
-| `/api/users/{userId}`     | `GET`  | Retrieves user information                          |
-| `/api/plants`             | `POST` | Adds a new plant to the user’s collection           |
-| `/api/plants/{plantId}`   | `GET`  | Fetches details for a specific plant                |
-| `/api/plants/{plantId}`   | `PUT`  | Updates details of an existing plant                |
-| `/api/reminders`          | `POST` | Creates a new watering reminder                     |
-| `/api/reminders/{reminderId}` | `GET` | Retrieves a specific reminder for a plant        |
-| `/api/reminders/{reminderId}` | `DELETE` | Deletes a specific reminder                   |
-| `/api/notifications/send` | `POST` | Sends a notification to a specific user             |
-| `/api/notifications/check-watering` | `POST` | Triggers a check for watering reminders   |
-| `/api/notifications/check-fertilizing` | `POST` | Triggers a check for fertilizing reminders|
-| `/api/GetPlantURL/{ImageURL}` | `GET` | Identify a plant through url or Imagepath        |
-| `/api/PlantDiseaseIdentification/{plant}`| `GET`| Provide information about common plant diseases|
 
-### Request and Response Formats
-#### `/api/users` (POST)
-- **Request:**
-  - **Headers:** `Content-Type: application/json`
-  - **Body:**
-    ```json
-    {
-      "username": "string",
-      "email": "string",
-      "password": "string"
-    }
-    ```
-- **Response:**
-  - **Status:** 201 Created
-  - **Body:**
-    ```json
-    {
-      "userId": "string",
-      "username": "string",
-      "email": "string",
-      "createdAt": "timestamp"
-    }
-    ```
 
 #### `/api/plants` (POST)
 - **Request:**
