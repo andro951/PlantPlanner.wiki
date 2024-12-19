@@ -16,6 +16,9 @@ This section documents the Web APIs and custom cloud functions used by the Plant
 | `/api/reminders`          | `POST` | Creates a new watering reminder                     |
 | `/api/reminders/{reminderId}` | `GET` | Retrieves a specific reminder for a plant        |
 | `/api/reminders/{reminderId}` | `DELETE` | Deletes a specific reminder                   |
+| `/api/notifications/send` | `POST` | Sends a notification to a specific user             |
+| `/api/notifications/check-watering` | `POST` | Triggers a check for watering reminders   |
+| `/api/notifications/check-fertilizing` | `POST` | Triggers a check for fertilizing reminders|
 | `/api/GetPlantURL/{ImageURL}` | `GET` | Identify a plant through url or Imagepath        |
 | `/api/PlantDiseaseIdentification/{plant}`| `GET`| Provide information about common plant diseases|
 
@@ -99,6 +102,63 @@ This section documents the Web APIs and custom cloud functions used by the Plant
     }
     ```
 
+#### `/api/notifications/send` (POST)
+- **Request:**
+  - **Headers:** `Content-Type: application/json, Authorization: Bearer <FirebaseToken>`
+  - **Body:**
+    ```json
+    {
+      "message": "string",
+      "userId": "string"
+    }
+    ```
+- **Response:**
+  - **Status:** 200 OK
+  - **Body:**
+    ```json
+    {
+      "status": "success",
+      "details": "Notification sent successfully"
+    }
+    ```
+
+#### `/api/notifications/check-watering` (POST)
+- **Request:**
+  - **Headers:** `Authorization: Bearer <FirebaseToken>`
+  - **Body:**
+    ```json
+    {
+    }
+    ```
+- **Response:**
+  - **Status:** 200 OK
+  - **Body:**
+    ```json
+    {
+      "status": "success",
+      "details": "Watering reminders processed"
+    }
+    ```
+
+#### `/api/notifications/check-fertilizing` (POST)
+- **Request:**
+  - **Headers:** `Authorization: Bearer <FirebaseToken>`
+  - **Body:**
+    ```json
+    {
+    }
+    ```
+- **Response:**
+  - **Status:** 200 OK
+  - **Body:**
+    ```json
+    {
+      "status": "success",
+      "details": "Fertilizing reminders processed"
+    }
+    ```
+
+
 ### Authentication
 Authentication for the PlantPlanner API is managed via Firebase Authentication. Each request from an authenticated user must include a Firebase-generated token in the request headers. Tokens are issued upon user login and must be passed in the `Authorization` header for secure access.
 
@@ -175,3 +235,5 @@ The API is free to use, offering 500 requests per day under the free tier, makin
 The Perenual API (/api/PlantDiseaseIdentification/{plant}) is a GET method-based API designed for identifying and diagnosing common plant diseases. By providing a plant species string, the API retrieves detailed information about potential diseases, remedies, and additional insights to support plant care and health. This API offers 100 free requests per day, making it a practical choice for projects like our Plant Planner app. It helps users detect and address plant health issues effectively, ensuring informed solutions.
 
 
+### OneSignal API
+The OneSignal API (/api/notifications/send) is a POST method-based API integrated with Firebase Cloud Functions to deliver push notifications for plant care reminders and updates. By specifying a user and message, the API sends notifications tailored to watering and fertilizing schedules. This API offers 150 free requests per second per app, making it a scalable and efficient solution for high-demand applications. It enhances user engagement by ensuring timely and personalized notifications, supporting effective and consistent plant care.
