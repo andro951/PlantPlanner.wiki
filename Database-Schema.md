@@ -59,3 +59,32 @@ This database was created by pulling all of the plants from Permapeople then hav
 | SoilType                  | TEXT       | Preferred type of soil.                                              |
 | ThumbImage                | TEXT       | URL for the Permapeople thumbnail image for the plant.               |
 | TitleImage                | TEXT       | URL for the Permapeople title image for the plant.                   |
+
+FlutterFlow Queries:
+PlantQuery - Takes 2 arguments;
+    searchString - The string to match with the values in the table,
+    column - The name of the column to match (e.g., Name/Type/Family/ScientificName)
+Returns a list of rows where the searchString is contained in the specified column.  The resulting row contains data from every column (none excluded).  The strings are converted to lowercase before being checked.
+
+GetPlantById - Takes 1 argument:
+    permapeopleId - The Permapeople Id of the plant.
+Returns 1 row that matches the permapeopleId.  The resulting row contains data from every column (none excluded).
+
+The resulting rows are identical, but FlutterFlow treats them as different types, so you have to be very careful when choosing which one you want to use and sometimes need to use both depending on the input to the page.
+
+#### MyPlants (Firebase Subcollection on the Users collection)
+
+This collection is the list of Plants the User wanted to have in their My Plants list.  WateringFrequency and LastWatered is used to determine if a watering notification should be sent to the user if WateringReminders is true. (Same for Fertilizing)  Used to display the Plant Cards on the MyPlants page, and the Notifications on the HomePage.
+
+| Column Name               | Data Type  | Description                                                          |
+|---------------------------|------------|----------------------------------------------------------------------|
+| Name                      | String     | The name of the plant.                                               |
+| Nickname                  | String     | The nickname given to the plant.                                     |
+| WateringFrequency         | Double     | The frequency of watering (in days).                                 |
+| LastWatered               | DateTime   | The date and time when the plant was last watered.                   |
+| Indoor                    | Boolean    | Indoor if true.  Outdoors if false.                                  |
+| FertilizerReminders       | Boolean    | Whether fertilizer reminders are enabled or disabled.                |
+| FertilizerFrequencyInDays | Double     | The frequency of fertilizer application (in days).                   |
+| LastFertilized            | DateTime   | The date and time when the plant was last fertilized.                |
+| PermapeopleId             | Integer    | Used to obtain the permapeople data for this plant.                  |
+| WateringReminders         | Boolean    | Whether watering reminders are enabled or disabled.                  |
